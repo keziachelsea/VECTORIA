@@ -127,6 +127,28 @@ CSS = """
 .stApp [data-testid="stCheckbox"] label > span,.stApp [data-testid="stToggle"] [data-baseweb="checkbox"] > div:first-child{background-color:#C9CFDB;}
 .stApp [data-testid="stToggle"] [data-baseweb="checkbox"] input:checked ~ div:first-of-type,.stApp [data-testid="stToggle"] label:has(input:checked) [data-baseweb="checkbox"] > div:first-child{background-color:#142B4A !important;}
 .stApp [data-testid="stSlider"] [role="slider"]{background:#142B4A !important;}
+.stApp [data-testid="stSelectbox"] [role="group"],.stApp [data-testid="stNumberInputContainer"],.stApp [data-testid="stTextInputRootElement"]{background:#FFFFFF !important;border:1px solid #D9DEE8 !important;border-radius:10px !important;}
+.stApp [data-testid="stSelectbox"] [role="group"] *,.stApp [data-testid="stNumberInputContainer"] input{color:#202938 !important;}
+.stApp [data-testid="stSelectbox"] [role="group"] button{background:transparent !important;}
+.stApp [data-testid="stSelectbox"] [role="group"] svg{color:#142B4A !important;}
+.stApp [data-testid="stSelectbox"] [role="group"] svg path:first-of-type{fill:none !important;}
+.stApp [data-testid="stSelectbox"] [role="group"] svg path:not(:first-of-type){fill:#142B4A !important;}
+.stApp [data-testid="stNumberInputContainer"] button{background:#F7F8FC !important;color:#202938 !important;border:0 !important;}
+.stApp [data-testid="stNumberInputContainer"] button svg,.stApp [data-testid="stNumberInputContainer"] button svg *{fill:#202938 !important;color:#202938 !important;}
+.stApp [data-testid="stRadioOption"] > div > div:first-child{background-color:#FFFFFF !important;border:2px solid #8B7CF6 !important;}
+.stApp [data-testid="stRadioOption"]:has(input:checked) > div > div:first-child{background-color:#142B4A !important;border-color:#142B4A !important;}
+.stApp [data-testid="stToggle"] label > div:first-of-type,.stApp [data-testid="stCheckbox"] label > span:first-of-type{background-color:#C9CFDB !important;}
+.stApp [data-testid="stToggle"] label:has(input:checked) > div:first-of-type,.stApp [data-testid="stCheckbox"] label:has(input:checked) > span:first-of-type{background-color:#142B4A !important;}
+body > div [role="listbox"],body > div [role="listbox"] li,[data-testid="stSelectboxVirtualDropdown"],[data-testid="stSelectboxVirtualDropdown"] *,ul[role="listbox"] *{background-color:#FFFFFF !important;color:#202938 !important;}
+[role="option"]:hover,[role="option"][aria-selected="true"]{background-color:#EDEAFF !important;}
+.stApp [data-testid="stSlider"] [data-baseweb="slider"] div[role="slider"],.stApp [data-testid="stSliderThumb"],.stApp [role="slider"]{background-color:#142B4A !important;border-color:#142B4A !important;}
+.stApp [data-testid="stSliderThumbValue"]{color:#202938 !important;background:transparent !important;}
+.stApp [data-testid="stTickBarMin"],.stApp [data-testid="stTickBarMax"]{color:#778196 !important;}
+.stApp [data-testid="stDataFrame"]{background:#FFFFFF;border:1px solid #E7EAF0;border-radius:12px;}
+.stApp [data-testid="stVerticalBlock"],.stApp [data-testid="stExpanderDetails"],.stApp [data-testid="stExpander"] details{border-color:#E7EAF0 !important;}
+.stApp label:has(input[role="switch"]) > div:first-of-type{background-color:#C9CFDB !important;}
+.stApp label:has(input[role="switch"]:checked) > div:first-of-type{background-color:#142B4A !important;}
+div:has(> [data-testid="stSelectboxVirtualDropdown"]),div:has(> ul[role="listbox"]),ul[role="listbox"]{border:1px solid #D9DEE8 !important;border-radius:10px !important;background-color:#FFFFFF !important;}
 @media (max-width:768px){.hero h1{font-size:2.4rem;}.page-head h1{font-size:1.7rem;}}
 """
 
