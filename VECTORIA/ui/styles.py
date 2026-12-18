@@ -94,6 +94,39 @@ CSS = """
 .idbox{background:var(--lilac);border:1px solid var(--pink-line);border-radius:14px;padding:0.9rem 1rem;min-height:5rem;display:flex;flex-direction:column;justify-content:center;}
 .idlabel{font-size:0.8rem;color:var(--muted);margin-bottom:0.25rem;}
 .idnum{font-family:var(--display);font-weight:700;font-size:1.12rem;letter-spacing:0.03em;white-space:nowrap;color:var(--navy);}
+/* force a light look even when the visitor's browser or Streamlit theme is dark */
+:root,html,body{color-scheme:light;}
+.stApp,[data-testid="stAppViewContainer"],[data-testid="stMain"],[data-testid="stHeader"],[data-testid="stSidebar"] > div{color:#202938;}
+.stApp [data-baseweb="input"],.stApp [data-baseweb="input"] > div,.stApp [data-baseweb="base-input"],.stApp [data-baseweb="select"] > div,.stApp [data-baseweb="select"] > div > div,.stApp [data-baseweb="textarea"]{background:#FFFFFF !important;color:#202938 !important;}
+.stApp input,.stApp textarea{background:#FFFFFF !important;color:#202938 !important;-webkit-text-fill-color:#202938 !important;caret-color:#202938;}
+.stApp [data-baseweb="select"] *,.stApp [data-baseweb="input"] *{color:#202938 !important;}
+.stApp [data-testid="stNumberInput"] button{background:#F7F8FC !important;color:#202938 !important;}
+.stApp [data-testid="stNumberInput"] button *{color:#202938 !important;}
+[data-baseweb="popover"],[data-baseweb="popover"] > div,[data-baseweb="menu"],[data-baseweb="popover"] ul,[data-baseweb="popover"] li{background:#FFFFFF !important;color:#202938 !important;}
+[data-baseweb="popover"] li *{color:#202938 !important;}
+[data-baseweb="popover"] li:hover,[data-baseweb="popover"] li[aria-selected="true"]{background:#EDEAFF !important;}
+.stApp [role="radiogroup"] label p,.stApp [data-testid="stWidgetLabel"] p,.stApp label p{color:#202938 !important;}
+.stApp [data-baseweb="radio"] > div:first-child{background-color:#FFFFFF !important;border-color:#8B7CF6 !important;}
+.stApp [data-baseweb="radio"] input:checked + div,.stApp [data-baseweb="radio"] [aria-checked="true"] > div:first-child{background-color:#142B4A !important;border-color:#142B4A !important;}
+.stApp [data-testid="stFileUploader"] section,.stApp [data-testid="stFileUploader"] section *{background:#F7F8FC !important;color:#202938 !important;}
+.stApp [data-testid="stFileUploader"] button{background:#FFFFFF !important;border:1px solid #D9D3FB !important;}
+.stApp [data-testid="stFileUploader"] button *{background:transparent !important;}
+.stApp [data-testid="stExpander"] details,.stApp [data-testid="stExpander"] summary{background:#FFFFFF !important;color:#142B4A !important;}
+.stApp [data-testid="stAlert"]{background:#EDEAFF !important;}
+.stApp [data-testid="stAlert"] *{color:#142B4A !important;}
+.stApp [data-testid="stTable"] *,.stApp table,.stApp th,.stApp td{background:#FFFFFF !important;color:#202938 !important;}
+.stApp [data-testid="stSlider"] p,.stApp [data-testid="stSlider"] div{color:#202938;}
+.stApp [data-testid="stToggle"] p{color:#202938 !important;}
+[data-testid="stSidebar"]{background:#F7F8FC !important;}
+.stApp [data-testid="stCaptionContainer"],.stApp [data-testid="stCaptionContainer"] *{color:#778196 !important;}
+.stApp [data-baseweb="select"] div{background-color:#FFFFFF !important;}
+.stApp [data-baseweb="input"],.stApp [data-baseweb="base-input"],.stApp [data-baseweb="select"] > div{border:1px solid #D9DEE8 !important;border-radius:10px !important;}
+[data-testid="stVerticalBlockBorderWrapper"],[data-testid="stVerticalBlockBorderWrapper"] > div,[data-testid="stVerticalBlockBorderWrapper"] > div > div{border-color:#E7EAF0 !important;}
+.stApp [role="radiogroup"] label > div:first-child{background-color:#FFFFFF !important;border:2px solid #8B7CF6 !important;}
+.stApp [role="radiogroup"] label:has(input:checked) > div:first-child{background-color:#142B4A !important;border-color:#142B4A !important;}
+.stApp [data-testid="stCheckbox"] label > span,.stApp [data-testid="stToggle"] [data-baseweb="checkbox"] > div:first-child{background-color:#C9CFDB;}
+.stApp [data-testid="stToggle"] [data-baseweb="checkbox"] input:checked ~ div:first-of-type,.stApp [data-testid="stToggle"] label:has(input:checked) [data-baseweb="checkbox"] > div:first-child{background-color:#142B4A !important;}
+.stApp [data-testid="stSlider"] [role="slider"]{background:#142B4A !important;}
 @media (max-width:768px){.hero h1{font-size:2.4rem;}.page-head h1{font-size:1.7rem;}}
 """
 
